@@ -1,0 +1,4 @@
+certs/*
+.env
+go.mod
+go.sum
